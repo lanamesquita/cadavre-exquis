@@ -20,3 +20,4 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 -aii aii- eu dizia... GUGU? é você?
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 et no planeta dos macacos
+e então ele começa a contar histórias do lendas urbanas
