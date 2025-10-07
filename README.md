@@ -20,14 +20,17 @@ Vejo três homens cabeçudos me olhavam!!! estou com muito medo
 o homem  mais alto dizia -- Raul, não apague os commits dos coleguinhas! ai dento - ele responde
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 -aii aii- eu dizia... GUGU? é você?
-AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 et no planeta dos macacos
 e então ele começa a contar histórias do lendas urbanas
 
 <div align="center">
 <img src="https://tr.rbxcdn.com/180DAY-0255228c95f8d62a663bcce00516e10f/420/420/ShoulderAccessory/Webp/noFilter" alt="drawing" width="200"/>
 </div>
+quando uma música estranha surge de repente
+aaaaaaa
+EU NÃO CONSIGO MAIIIIIS.....
 
 Era o homem das carça erguida 
 ! [Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
 
+Valeime Minha Nossa Senhora
