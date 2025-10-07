@@ -39,3 +39,9 @@ Não aguento mais, ele disse
 estou cansado chefe muito cansadoooooooooooooooooooooooooooooooooooo
 eu cansei de tanto tentar commitar, achei que era real mas era free fire...
 Perdi no clash royale pros et
+
+teste não aguento mais 
+acaba acaba acaba
+socorro
+nao sei programar :)
+então comecei a imitar o pica-pau puxando os cabelos e gritando "EU NAO AGUENTO EU NAO AGUENTO!!!"
