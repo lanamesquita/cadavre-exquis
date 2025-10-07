@@ -24,3 +24,4 @@ e então ele começa a contar histórias do lendas urbanas
 <div align="center">
 <img src="https://tr.rbxcdn.com/180DAY-0255228c95f8d62a663bcce00516e10f/420/420/ShoulderAccessory/Webp/noFilter" alt="drawing" width="200"/>
 </div>
+aaaaaaa
