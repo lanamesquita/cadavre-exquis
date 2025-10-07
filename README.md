@@ -12,3 +12,4 @@ em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho ch
 EU... virei um leão?! O que está acontecendo com meu corpo? Não consigo senti-lo
 Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
 -aii aii- eu dizia...
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
