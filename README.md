@@ -1,3 +1,3 @@
 # Cadáver Esquisito ☠️
 Eu estava em Quixadá na praça do Leão então...
-Tomando uma caipirinha de maracujá
+Tomando uma caipirinha de maracujá da pirigo drinks
