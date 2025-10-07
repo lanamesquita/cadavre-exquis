@@ -28,6 +28,7 @@ quando uma música estranha surge de repente
 aaaaaaa
 EU NÃO CONSIGO MAIIIIIS.....
 
+<<<<<<< HEAD
 Era o homem das carça erguida
 ![Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
 
@@ -35,3 +36,8 @@ Valeime Minha Nossa Senhora
 
 Boa Noite amigo, ele disse...
 Não aguento mais, ele disse
+=======
+Era o homem das carça erguida 
+eu corri pra muito longe e fiquei com medo
+! [Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
+>>>>>>> 8395052 (medo)
