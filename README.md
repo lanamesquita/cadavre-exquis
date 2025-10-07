@@ -1,4 +1,4 @@
-
+ 
 # Cadáver Esquisito ☠️
 
 
@@ -46,3 +46,6 @@ nao sei programar :)
 então comecei a imitar o pica-pau puxando os cabelos e gritando "EU NAO AGUENTO EU NAO AGUENTO!!!"
 
 Fiquei foi na minha...
+
+aqui é o recado da ultima a sair, daquela que esperou pelo golpe de misricórdia...
+Esperei pela saída da minha ultima lágrima de esperança...
