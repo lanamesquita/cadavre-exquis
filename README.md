@@ -34,7 +34,6 @@ Valeime Minha Nossa Senhora
 
 Boa Noite amigo, ele disse...
 
-
 Não aguento mais, ele disse
 estou cansado chefe muito cansadoooooooooooooooooooooooooooooooooooo
 eu cansei de tanto tentar commitar, achei que era real mas era free fire...
@@ -45,3 +44,5 @@ acaba acaba acaba
 socorro
 nao sei programar :)
 então comecei a imitar o pica-pau puxando os cabelos e gritando "EU NAO AGUENTO EU NAO AGUENTO!!!"
+
+Fiquei foi na minha...
