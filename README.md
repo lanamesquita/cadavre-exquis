@@ -1,7 +1,6 @@
 
 # Cadáver Esquisito ☠️
 
-![Image](https://i.pinimg.com/736x/af/39/0f/af390fcf3abb1774febd0153387e9778.jpg)
 
 Eu estava em Quixadá na praça do Leão
 Tomando uma caipirinha de maracujá da pirigo drinks
@@ -30,7 +29,9 @@ quando uma música estranha surge de repente
 aaaaaaa
 EU NÃO CONSIGO MAIIIIIS.....
 
-Era o homem das carça erguida 
-! [Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
 
 Valeime Minha Nossa Senhora
+<<<<<<< HEAD
+
+Boa Noite amigo, ele disse...
+wbidnbuwodsknvbfshdjncx
