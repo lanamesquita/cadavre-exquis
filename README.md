@@ -9,10 +9,23 @@ Com o passar do tempo, a intensidade aumentava
 até que perdi a consciência, e acordei em um lugar completamente diferente!
 FUI ABDUZIDO!!!!
 em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho cheio de pirigo drinksKKKKKKKKKKKKKKKKKKKKK...
+em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho cheio de pirigo drinksKKKKKKKKKKKKKKKKKKKKK... 
+EU... virei um leão?! O que está acontecendo com meu corpo? Não consigo senti-lo
+Estou dormente... Minha visão está turva... eu não fazia ideia de onde estava e do que fazer naquele momento, apenas senti medo.
+Estou dormente... Minha visão está turva... 
+Escuto um voz do além eu não fazia ideia de onde estava e do que fazer naquele momento, apenas senti medo.
+Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
+-aii aii- eu dizia...
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+-aii aii- eu dizia... GUGU? é você?
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Estou dormente... Minha visão está turva...
 O que está acontecendo com meu corpo? Não consigo sentir meu corpo
 Escuto um voz do além
 E tudo escureceu.
 Vejo três homens cabeçudos me olhavam!!! estou com muito medo
+Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
+Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
 -aii aii- eu dizia...
 o homem  mais alto dizia -- Raul, não apague os commits dos coleguinhas! ai dento - ele responde
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -26,3 +39,5 @@ e então ele começa a contar histórias do lendas urbanas
 </div>
 
 quando uma música estranha surge de repente
+EU NÃO CONSIGO MAIIIIIS.....
+
