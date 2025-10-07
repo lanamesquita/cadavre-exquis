@@ -1,5 +1,6 @@
 # Cadáver Esquisito ☠️
-Eu estava em Quixadá na praça do Leão então...
+Eu estava em Quixadá na praça do Leão 
 Tomando uma caipirinha de maracujá da pirigo drinks
-quando avistei uma luz muito forte
->>>>>>> fd51527ff3add5d86c0abdc4797ebd511aff7f5e
+quando avistei uma luz muito forte se aproximando. 
+Com o passar do tempo, a intensidade aumentava
+
