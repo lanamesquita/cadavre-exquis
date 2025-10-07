@@ -20,3 +20,4 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 et no planeta dos macacos
 e então ele começa a contar histórias do lendas urbanas
+quando uma música estranha surge de repente
