@@ -31,7 +31,10 @@ EU NÃO CONSIGO MAIIIIIS.....
 
 
 Valeime Minha Nossa Senhora
-<<<<<<< HEAD
+
 
 Boa Noite amigo, ele disse...
-wbidnbuwodsknvbfshdjncx
+
+
+Não aguento mais, ele disse
+
