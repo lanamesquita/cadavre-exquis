@@ -18,4 +18,4 @@ em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho ch
 EU... virei um leão?! O que está acontecendo com meu corpo? Não consigo senti-lo
 Estou dormente... Minha visão está turva... eu não fazia ideia de onde estava e do que fazer naquele momento, apenas senti medo.
 Estou dormente... Minha visão está turva... 
-Escuto um voz do além
+Escuto um voz do além eu não fazia ideia de onde estava e do que fazer naquele momento, apenas senti medo.
