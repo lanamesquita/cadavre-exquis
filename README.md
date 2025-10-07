@@ -32,9 +32,9 @@ EU NÃO CONSIGO MAIIIIIS.....
 
 Valeime Minha Nossa Senhora
 
-
 Boa Noite amigo, ele disse...
 
 
 Não aguento mais, ele disse
 estou cansado chefe muito cansadoooooooooooooooooooooooooooooooooooo
+no céu tem pão?
