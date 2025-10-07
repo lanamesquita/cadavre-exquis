@@ -19,6 +19,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 -aii aii- eu dizia... GUGU? é você?
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 Estou dormente... Minha visão está turva...
+O que está acontecendo com meu corpo? Não consigo sentir meu corpo
 Escuto um voz do além
 E tudo escureceu.
 Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
