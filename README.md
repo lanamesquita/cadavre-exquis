@@ -12,8 +12,7 @@ em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho ch
 O que está acontecendo com meu corpo? Não consigo sentir meu corpo
 Escuto um voz do além
 E tudo escureceu.
-
-Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
+Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
 -aii aii- eu dizia...
 o homem  mais alto dizia -- Raul, não apague os commits dos coleguinhas! ai dento - ele responde
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
