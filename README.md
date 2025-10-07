@@ -16,4 +16,6 @@ Escuto um voz do além eu não fazia ideia de onde estava e do que fazer naquele
 Estou dormente... Minha visão está turva... Vejo três homens cabeçudos me olhavam!!! estou com muito medo 
 -aii aii- eu dizia...
 AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+-aii aii- eu dizia... GUGU? é você?
+AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
