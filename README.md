@@ -28,8 +28,8 @@ quando uma música estranha surge de repente
 aaaaaaa
 EU NÃO CONSIGO MAIIIIIS.....
 
-Era o homem das carça erguida 
-! [Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
+Era o homem das carça erguida
+![Image](https://pbs.twimg.com/profile_images/1395944334495789056/KDlWaIxY_400x400.jpg)
 
 Valeime Minha Nossa Senhora
 
