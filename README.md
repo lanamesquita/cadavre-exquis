@@ -10,8 +10,10 @@ até que perdi a consciência, e acordei em um lugar completamente diferente!
 FUI ABDUZIDO!!!!
 em um espaço branco que parecia uma clinica, eu sentia pontadas no meu bucho cheio de pirigo drinks... três homens cabeçudos me olhavam!!! estou com muito medo -aii aii- eu dizia...
 EU... virei um leão?! O que está acontecendo com meu corpo? Não consigo senti-lo
+olho para onde deveria estar minhas mões e só o que vejo são patas e grandes garras peludas
 Estou dormente... Minha visão está turva. eusou um et
 O que está acontecendo com meu corpo? Não consigo sentir meu corpo
+mas sei que estou peludo como um gato selvagem
 Escuto um voz do além
 E tudo escureceu.
 Vejo três homens cabeçudos me olhavam!!! estou com muito medo
